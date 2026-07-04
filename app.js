@@ -44,6 +44,8 @@ document.addEventListener("DOMContentLoaded", () => {
 function initApp() {
   // Load configuration
   state.apiUrl = localStorage.getItem(CONFIG.API_URL_KEY) || "";
+  state.apiUrl = "https://script.google.com/macros/s/AKfycbyrwpklaqpYCRAviFdSkKiJ_lvnxVn4R3lGHIE6khqew6_LW30QG9HlUEQnr5sdlzBA/exec";
+   state.isMockMode = false;
   document.getElementById("api-url-input").value = state.apiUrl;
   
   if (state.apiUrl) {
